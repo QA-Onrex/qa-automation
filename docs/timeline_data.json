@@ -4231,5 +4231,635 @@
       "passed_details": [],
       "failed_details": []
     }
+  },
+  "2026-12-01T20:00:00Z": {
+    "ALL": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "katalon_cleanup_jenkins_tmp",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_215930_1796158934519.html",
+          "profile": "default DYNAREX intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T20:59:36.440000Z",
+          "end_time": "2026-12-01T22:02:13.603+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intdev": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "katalon_cleanup_jenkins_tmp",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_215930_1796158934519.html",
+          "profile": "default DYNAREX intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T20:59:36.440000Z",
+          "end_time": "2026-12-01T22:02:13.603+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-01T21:00:00Z": {
+    "ALL": {
+      "total": 10,
+      "passed": 9,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "Scan vehicle documents",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178644372.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:20:32.250000Z",
+          "end_time": "2026-12-01T22:27:34.137+01:00"
+        },
+        {
+          "full_name": "1_Login_logout/1a_Login-Logout",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220247_1796178639065.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:03:19.710000Z",
+          "end_time": "2026-12-01T22:04:45.280+01:00"
+        },
+        {
+          "full_name": "1_Login_logout/1b_login_logout_multi_client",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220247_1796178641106.html",
+          "profile": "multi user intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:04:49.538000Z",
+          "end_time": "2026-12-01T22:06:06.534+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2b_ClaimType_PrintFlagLogic",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178643249.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:07:47.127000Z",
+          "end_time": "2026-12-01T22:20:28.227+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2a_Case admin data",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178642179.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:06:11.017000Z",
+          "end_time": "2026-12-01T22:07:42.678+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3b_vehicle identification PKW Opel Zafira",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178647879.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:41:29.948000Z",
+          "end_time": "2026-12-01T22:43:24.901+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3a_1_DDT - special VIN identifications",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178646866.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:32:25.075000Z",
+          "end_time": "2026-12-01T22:41:25.714+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3c_vehicle identification LKW",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178648909.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:43:28.899000Z",
+          "end_time": "2026-12-01T22:45:32.737+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-3_serial equipment - Skoda",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178652255.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:54:57.383000Z",
+          "end_time": "2026-12-01T22:57:51.180+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "3_vehicle page/3a_vehicle identification VIN",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178645808.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:27:38.428000Z",
+          "end_time": "2026-12-01T22:32:20.842+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 10,
+      "passed": 9,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "Scan vehicle documents",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178644372.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:20:32.250000Z",
+          "end_time": "2026-12-01T22:27:34.137+01:00"
+        },
+        {
+          "full_name": "1_Login_logout/1a_Login-Logout",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220247_1796178639065.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:03:19.710000Z",
+          "end_time": "2026-12-01T22:04:45.280+01:00"
+        },
+        {
+          "full_name": "1_Login_logout/1b_login_logout_multi_client",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220247_1796178641106.html",
+          "profile": "multi user intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:04:49.538000Z",
+          "end_time": "2026-12-01T22:06:06.534+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2b_ClaimType_PrintFlagLogic",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178643249.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:07:47.127000Z",
+          "end_time": "2026-12-01T22:20:28.227+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2a_Case admin data",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178642179.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:06:11.017000Z",
+          "end_time": "2026-12-01T22:07:42.678+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3b_vehicle identification PKW Opel Zafira",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178647879.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:41:29.948000Z",
+          "end_time": "2026-12-01T22:43:24.901+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3a_1_DDT - special VIN identifications",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178646866.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:32:25.075000Z",
+          "end_time": "2026-12-01T22:41:25.714+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3c_vehicle identification LKW",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178648909.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:43:28.899000Z",
+          "end_time": "2026-12-01T22:45:32.737+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-3_serial equipment - Skoda",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178652255.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:54:57.383000Z",
+          "end_time": "2026-12-01T22:57:51.180+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "3_vehicle page/3a_vehicle identification VIN",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178645808.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T21:27:38.428000Z",
+          "end_time": "2026-12-01T22:32:20.842+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-01T22:00:00Z": {
+    "ALL": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "6_valuation/6a_valuation",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178662036.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:35:55.836000Z",
+          "end_time": "2026-12-01T23:44:09.714+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3e_vehicle states tab",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178655313.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:03:07.266000Z",
+          "end_time": "2026-12-01T23:07:46.246+01:00"
+        },
+        {
+          "full_name": "4_participants page/4a_participants",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178658836.html",
+          "profile": "default intdev",
+          "passed": 27,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:14:51.843000Z",
+          "end_time": "2026-12-01T23:23:51.825+01:00"
+        },
+        {
+          "full_name": "6_valuation/6c_valuation ExpertPlusPartner",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178664346.html",
+          "profile": "SD3ep intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:52:40.455000Z",
+          "end_time": "2026-12-01T23:57:42.653+01:00"
+        },
+        {
+          "full_name": "6_valuation/6d_valuation HGV",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178665366.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:57:46.826000Z",
+          "end_time": "2026-12-02T00:01:52.026+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-5_additional equipment - Skoda",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178654261.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:00:00.211000Z",
+          "end_time": "2026-12-01T23:03:03.139+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intdev": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "6_valuation/6a_valuation",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178662036.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:35:55.836000Z",
+          "end_time": "2026-12-01T23:44:09.714+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3e_vehicle states tab",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178655313.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:03:07.266000Z",
+          "end_time": "2026-12-01T23:07:46.246+01:00"
+        },
+        {
+          "full_name": "4_participants page/4a_participants",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178658836.html",
+          "profile": "default intdev",
+          "passed": 27,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:14:51.843000Z",
+          "end_time": "2026-12-01T23:23:51.825+01:00"
+        },
+        {
+          "full_name": "6_valuation/6c_valuation ExpertPlusPartner",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178664346.html",
+          "profile": "SD3ep intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:52:40.455000Z",
+          "end_time": "2026-12-01T23:57:42.653+01:00"
+        },
+        {
+          "full_name": "6_valuation/6d_valuation HGV",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178665366.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:57:46.826000Z",
+          "end_time": "2026-12-02T00:01:52.026+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-5_additional equipment - Skoda",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178654261.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T22:00:00.211000Z",
+          "end_time": "2026-12-01T23:03:03.139+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-01T23:00:00Z": {
+    "ALL": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "9_regional salvage request",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178669656.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:30:16.368000Z",
+          "end_time": "2026-12-02T00:33:33.354+01:00"
+        },
+        {
+          "full_name": "7_market value page",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178667340.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:04:04.135000Z",
+          "end_time": "2026-12-02T00:08:18.972+01:00"
+        },
+        {
+          "full_name": "Accounting",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178671687.html",
+          "profile": "default intdev",
+          "passed": 4,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:35:54.748000Z",
+          "end_time": "2026-12-02T00:37:55.167+01:00"
+        },
+        {
+          "full_name": "master data/1_text block master data",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178670751.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:33:37.486000Z",
+          "end_time": "2026-12-02T00:35:50.598+01:00"
+        },
+        {
+          "full_name": "6_valuation/6e_Manual Valuation",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178666366.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:01:56.651000Z",
+          "end_time": "2026-12-02T00:03:59.969+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intdev": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "9_regional salvage request",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178669656.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:30:16.368000Z",
+          "end_time": "2026-12-02T00:33:33.354+01:00"
+        },
+        {
+          "full_name": "7_market value page",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178667340.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:04:04.135000Z",
+          "end_time": "2026-12-02T00:08:18.972+01:00"
+        },
+        {
+          "full_name": "Accounting",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178671687.html",
+          "profile": "default intdev",
+          "passed": 4,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:35:54.748000Z",
+          "end_time": "2026-12-02T00:37:55.167+01:00"
+        },
+        {
+          "full_name": "master data/1_text block master data",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178670751.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:33:37.486000Z",
+          "end_time": "2026-12-02T00:35:50.598+01:00"
+        },
+        {
+          "full_name": "6_valuation/6e_Manual Valuation",
+          "netlify_url": "https://6b103946fed7c8e49f5273ea--qa-onrex.netlify.app/reports/20261201_220248_1796178666366.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-01T23:01:56.651000Z",
+          "end_time": "2026-12-02T00:03:59.969+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
   }
 }
