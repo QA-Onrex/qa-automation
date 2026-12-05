@@ -11148,10 +11148,22 @@
   },
   "2026-12-05T08:00:00Z": {
     "ALL": {
-      "total": 21,
-      "passed": 20,
+      "total": 22,
+      "passed": 21,
       "failed": 1,
       "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_095714_1796461504838.html",
+          "profile": "default - intdev",
+          "passed": 17,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T08:57:20.870000Z",
+          "end_time": "2026-12-05T10:00:56.867+01:00"
+        },
         {
           "full_name": "Test Suites/Order accepted and revoked",
           "netlify_url": "https://6b13d42fce46cb4102256517--qa-onrex.netlify.app/reports/20261205_094500_1796460994413.html",
@@ -11409,10 +11421,22 @@
       ]
     },
     "intdev": {
-      "total": 21,
-      "passed": 20,
+      "total": 22,
+      "passed": 21,
       "failed": 1,
       "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_095714_1796461504838.html",
+          "profile": "default - intdev",
+          "passed": 17,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T08:57:20.870000Z",
+          "end_time": "2026-12-05T10:00:56.867+01:00"
+        },
         {
           "full_name": "Test Suites/Order accepted and revoked",
           "netlify_url": "https://6b13d42fce46cb4102256517--qa-onrex.netlify.app/reports/20261205_094500_1796460994413.html",
@@ -11668,6 +11692,151 @@
           "end_time": "2026-12-05T09:53:45.979+01:00"
         }
       ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-05T09:00:00Z": {
+    "ALL": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_095714_1796461506481.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:01:00.671000Z",
+          "end_time": "2026-12-05T10:02:58.366+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462203136.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:14:59.980000Z",
+          "end_time": "2026-12-05T10:16:38.346+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462199036.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:06:00.940000Z",
+          "end_time": "2026-12-05T10:06:23.367+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462202151.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:08:55.830000Z",
+          "end_time": "2026-12-05T10:14:56.298+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462200451.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:06:27.127000Z",
+          "end_time": "2026-12-05T10:08:52.151+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intdev": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_095714_1796461506481.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:01:00.671000Z",
+          "end_time": "2026-12-05T10:02:58.366+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462203136.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:14:59.980000Z",
+          "end_time": "2026-12-05T10:16:38.346+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462199036.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:06:00.940000Z",
+          "end_time": "2026-12-05T10:06:23.367+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462202151.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:08:55.830000Z",
+          "end_time": "2026-12-05T10:14:56.298+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b14500050cc6339499c9425--qa-onrex.netlify.app/reports/20261205_100554_1796462200451.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-05T09:06:27.127000Z",
+          "end_time": "2026-12-05T10:08:52.151+01:00"
+        }
+      ],
+      "failed_details": []
     },
     "intacc": {
       "total": 0,
