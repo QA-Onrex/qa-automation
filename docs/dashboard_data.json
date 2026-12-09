@@ -23368,8 +23368,25 @@
                 "end": "2026-12-09T02:08:21.346+01:00"
               }
             ],
-            "Acceptance": [],
-            "All": "Development"
+            "Acceptance": [
+              {
+                "netlify_url": "https://6b192afc08da25d82ce1e71d--qa-onrex.netlify.app/reports/20261209_085117_1796803893313.html",
+                "html_filename": "20261209_085117_1796803893313.html",
+                "environment": "https://intacc-member.onrex.de/member/auth",
+                "project": "DYNAREX",
+                "test_suite_id": "Test Suites/billing/State assessment/billing state assessment - DYNAREX",
+                "profile": "default member intacc",
+                "test_cases": 40,
+                "passed": 40,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-09T08:51:25.622+01:00",
+                "end": "2026-12-09T09:11:31.985+01:00"
+              }
+            ],
+            "All": "Acceptance"
           }
         }
       },
@@ -65428,5 +65445,5 @@
     "2026.11.04",
     "2026.11.03"
   ],
-  "last_updated": "09/12/2026, 08:32:49 (GMT+1)"
+  "last_updated": "09/12/2026, 11:18:37 (GMT+1)"
 }
