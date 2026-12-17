@@ -4375,6 +4375,79 @@
             "Acceptance": [],
             "All": "Development"
           }
+        },
+        "2026.12.17": {
+          "sessions": {
+            "Development": [
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_140621_1797513084178.html",
+                "html_filename": "20261217_140621_1797513084178.html",
+                "environment": "https://intdev.onrex.de/auth",
+                "project": "DYNAREX",
+                "test_suite_id": "Test Suites/3_vehicle page/3e_vehicle states tab",
+                "profile": "default intdev",
+                "test_cases": 13,
+                "passed": 13,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T14:06:29.395+01:00",
+                "end": "2026-12-17T14:11:22.810+01:00"
+              }
+            ],
+            "Acceptance": [
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_151654_1797517308606.html",
+                "html_filename": "20261217_151654_1797517308606.html",
+                "environment": "https://intacc.onrex.de/auth",
+                "project": "DYNAREX",
+                "test_suite_id": "Test Suites/3_vehicle page/3e_vehicle states tab",
+                "profile": "default",
+                "test_cases": 13,
+                "passed": 13,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T15:17:03.030+01:00",
+                "end": "2026-12-17T15:21:47.525+01:00"
+              },
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_141925_1797513847704.html",
+                "html_filename": "20261217_141925_1797513847704.html",
+                "environment": "https://intacc.onrex.de/auth",
+                "project": "DYNAREX",
+                "test_suite_id": "Test Suites/3_vehicle page/3e_vehicle states tab",
+                "profile": "default",
+                "test_cases": 13,
+                "passed": 13,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T14:19:33.941+01:00",
+                "end": "2026-12-17T14:24:06.680+01:00"
+              },
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_141140_1797513388831.html",
+                "html_filename": "20261217_141140_1797513388831.html",
+                "environment": "https://intacc.onrex.de/auth",
+                "project": "DYNAREX",
+                "test_suite_id": "Test Suites/3_vehicle page/3e_vehicle states tab",
+                "profile": "default",
+                "test_cases": 13,
+                "passed": 12,
+                "failed": 1,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T14:11:48.548+01:00",
+                "end": "2026-12-17T14:16:18.845+01:00"
+              }
+            ],
+            "All": "Acceptance"
+          }
         }
       },
       "Test Suites/2_case admin page/2a_Case admin data": {
@@ -49980,6 +50053,22 @@
           "sessions": {
             "Development": [
               {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_125057_1797504729400.html",
+                "html_filename": "20261217_125057_1797504729400.html",
+                "environment": "https://intdev.onrex.de/auth/",
+                "project": "DYNAREX V2",
+                "test_suite_id": "Test Suites/Test Suites/Case Validation/Case Validation",
+                "profile": "dynarex intdev",
+                "test_cases": 3,
+                "passed": 3,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T12:51:11.336+02:00",
+                "end": "2026-12-17T12:52:07.686+02:00"
+              },
+              {
                 "netlify_url": "https://6b238e7f9cc2818f0da6bf16--qa-onrex.netlify.app/reports/20261217_034029_1797478691108.html",
                 "html_filename": "20261217_034029_1797478691108.html",
                 "environment": "https://intdev.onrex.de/auth/",
@@ -49996,7 +50085,83 @@
                 "end": "2026-12-17T04:37:48.941+01:00"
               }
             ],
-            "Acceptance": [],
+            "Acceptance": [
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_124804_1797504558604.html",
+                "html_filename": "20261217_124804_1797504558604.html",
+                "environment": "https://intacc.onrex.de/auth/",
+                "project": "DYNAREX V2",
+                "test_suite_id": "Test Suites/Test Suites/Case Validation/Case Validation",
+                "profile": "default",
+                "test_cases": 3,
+                "passed": 3,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T12:48:22.237+02:00",
+                "end": "2026-12-17T12:49:16.592+02:00"
+              }
+            ],
+            "All": "Development"
+          }
+        }
+      },
+      "Test Suites/Test Suites/Case Validation/Invoice Validation": {
+        "2026.12.17": {
+          "sessions": {
+            "Development": [
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_125225_1797504819333.html",
+                "html_filename": "20261217_125225_1797504819333.html",
+                "environment": "https://intdev.onrex.de/auth/",
+                "project": "DYNAREX V2",
+                "test_suite_id": "Test Suites/Test Suites/Case Validation/Invoice Validation",
+                "profile": "dynarex intdev",
+                "test_cases": 3,
+                "passed": 3,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T12:52:37.651+02:00",
+                "end": "2026-12-17T12:53:37.843+02:00"
+              }
+            ],
+            "Acceptance": [
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_124925_1797504644203.html",
+                "html_filename": "20261217_124925_1797504644203.html",
+                "environment": "https://intacc.onrex.de/auth/",
+                "project": "DYNAREX V2",
+                "test_suite_id": "Test Suites/Test Suites/Case Validation/Invoice Validation",
+                "profile": "default",
+                "test_cases": 3,
+                "passed": 3,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T12:49:39.083+02:00",
+                "end": "2026-12-17T12:50:42.699+02:00"
+              },
+              {
+                "netlify_url": "https://6b2403345a798db2e3898baf--qa-onrex.netlify.app/reports/20261217_115916_1797501632977.html",
+                "html_filename": "20261217_115916_1797501632977.html",
+                "environment": "https://intacc.onrex.de/auth/",
+                "project": "DYNAREX V2",
+                "test_suite_id": "Test Suites/Test Suites/Case Validation/Invoice Validation",
+                "profile": "default",
+                "test_cases": 3,
+                "passed": 3,
+                "failed": 0,
+                "error": 0,
+                "incomplete": 0,
+                "skipped": 0,
+                "start": "2026-12-17T11:59:29.546+02:00",
+                "end": "2026-12-17T12:00:30.524+02:00"
+              }
+            ],
             "All": "Development"
           }
         }
@@ -66448,5 +66613,5 @@
     "2026.11.12",
     "2026.11.11"
   ],
-  "last_updated": "17/12/2026, 09:56:26 (GMT+1)"
+  "last_updated": "17/12/2026, 16:43:53 (GMT+1)"
 }
