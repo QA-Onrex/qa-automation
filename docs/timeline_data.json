@@ -11247,10 +11247,22 @@
   },
   "2026-12-26T03:00:00Z": {
     "ALL": {
-      "total": 11,
-      "passed": 11,
-      "failed": 0,
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
       "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044005_1798256911410.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:44:28.284000Z",
+          "end_time": "2026-12-26T04:46:25.359+01:00"
+        },
         {
           "full_name": "Test Suites/Settings/Templates",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_032955_1798255609640.html",
@@ -11336,6 +11348,18 @@
           "end_time": "2026-12-26T04:26:29.097+01:00"
         },
         {
+          "full_name": "Test Suites/Verify participant details from inbox order",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256372009.html",
+          "profile": "default - intdev (deutsch)",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:38:02.641000Z",
+          "end_time": "2026-12-26T04:39:16.136+01:00"
+        },
+        {
           "full_name": "Test Suites/Verify Recipient ID Inbox Import",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256364151.html",
           "profile": "default - intdev",
@@ -11360,6 +11384,18 @@
           "end_time": "2026-12-26T04:28:15.630+01:00"
         },
         {
+          "full_name": "Test Suites/Reject order",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256358622.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:28:19.402000Z",
+          "end_time": "2026-12-26T04:28:48.831+01:00"
+        },
+        {
           "full_name": "Test Suites/Order forwarded to another user",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256362071.html",
           "profile": "default - intdev",
@@ -11372,6 +11408,30 @@
           "end_time": "2026-12-26T04:31:37.040+01:00"
         },
         {
+          "full_name": "Test Suites/Inbox order without line break",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256370917.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:37:16.697000Z",
+          "end_time": "2026-12-26T04:37:58.873+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order not accepted and revoked",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256359763.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:28:52.589000Z",
+          "end_time": "2026-12-26T04:29:24.172+01:00"
+        },
+        {
           "full_name": "Test Suites/Return order",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256363147.html",
           "profile": "default - intdev",
@@ -11382,15 +11442,136 @@
           "skipped": 0,
           "start_time": "2026-12-26T03:31:40.702000Z",
           "end_time": "2026-12-26T04:32:40.287+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID UI case",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256365215.html",
+          "profile": "default - intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:33:45.119000Z",
+          "end_time": "2026-12-26T04:34:54.020+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order accepted and revoked",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256360907.html",
+          "profile": "default - intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:29:27.988000Z",
+          "end_time": "2026-12-26T04:30:29.769+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257600451.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:58:19.565000Z",
+          "end_time": "2026-12-26T04:59:55.012+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257598060.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:49:40.505000Z",
+          "end_time": "2026-12-26T04:52:07.238+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044907_1798257595937.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:49:14.309000Z",
+          "end_time": "2026-12-26T04:49:36.645+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257599207.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:52:10.999000Z",
+          "end_time": "2026-12-26T04:58:15.738+01:00"
         }
       ],
-      "failed_details": []
+      "failed_details": [
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044005_1798256909692.html",
+          "profile": "default - intdev",
+          "passed": 14,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:40:13.082000Z",
+          "end_time": "2026-12-26T04:44:24.529+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order with line break",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256369498.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:36:22.958000Z",
+          "end_time": "2026-12-26T04:37:12.891+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Workflow",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256367505.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 2,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:34:57.741000Z",
+          "end_time": "2026-12-26T04:36:19.130+01:00"
+        }
+      ]
     },
     "intdev": {
-      "total": 11,
-      "passed": 11,
-      "failed": 0,
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
       "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044005_1798256911410.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:44:28.284000Z",
+          "end_time": "2026-12-26T04:46:25.359+01:00"
+        },
         {
           "full_name": "Test Suites/Settings/Templates",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_032955_1798255609640.html",
@@ -11476,6 +11657,18 @@
           "end_time": "2026-12-26T04:26:29.097+01:00"
         },
         {
+          "full_name": "Test Suites/Verify participant details from inbox order",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256372009.html",
+          "profile": "default - intdev (deutsch)",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:38:02.641000Z",
+          "end_time": "2026-12-26T04:39:16.136+01:00"
+        },
+        {
           "full_name": "Test Suites/Verify Recipient ID Inbox Import",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256364151.html",
           "profile": "default - intdev",
@@ -11500,6 +11693,18 @@
           "end_time": "2026-12-26T04:28:15.630+01:00"
         },
         {
+          "full_name": "Test Suites/Reject order",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256358622.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:28:19.402000Z",
+          "end_time": "2026-12-26T04:28:48.831+01:00"
+        },
+        {
           "full_name": "Test Suites/Order forwarded to another user",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256362071.html",
           "profile": "default - intdev",
@@ -11512,6 +11717,30 @@
           "end_time": "2026-12-26T04:31:37.040+01:00"
         },
         {
+          "full_name": "Test Suites/Inbox order without line break",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256370917.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:37:16.697000Z",
+          "end_time": "2026-12-26T04:37:58.873+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order not accepted and revoked",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256359763.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:28:52.589000Z",
+          "end_time": "2026-12-26T04:29:24.172+01:00"
+        },
+        {
           "full_name": "Test Suites/Return order",
           "netlify_url": "https://6b2f58a679a7cf8d683dd1dc--qa-onrex.netlify.app/reports/20261226_042724_1798256363147.html",
           "profile": "default - intdev",
@@ -11522,9 +11751,118 @@
           "skipped": 0,
           "start_time": "2026-12-26T03:31:40.702000Z",
           "end_time": "2026-12-26T04:32:40.287+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID UI case",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256365215.html",
+          "profile": "default - intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:33:45.119000Z",
+          "end_time": "2026-12-26T04:34:54.020+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order accepted and revoked",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256360907.html",
+          "profile": "default - intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:29:27.988000Z",
+          "end_time": "2026-12-26T04:30:29.769+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257600451.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:58:19.565000Z",
+          "end_time": "2026-12-26T04:59:55.012+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257598060.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:49:40.505000Z",
+          "end_time": "2026-12-26T04:52:07.238+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044907_1798257595937.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:49:14.309000Z",
+          "end_time": "2026-12-26T04:49:36.645+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044908_1798257599207.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:52:10.999000Z",
+          "end_time": "2026-12-26T04:58:15.738+01:00"
         }
       ],
-      "failed_details": []
+      "failed_details": [
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_044005_1798256909692.html",
+          "profile": "default - intdev",
+          "passed": 14,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:40:13.082000Z",
+          "end_time": "2026-12-26T04:44:24.529+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order with line break",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256369498.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:36:22.958000Z",
+          "end_time": "2026-12-26T04:37:12.891+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Workflow",
+          "netlify_url": "https://6b2fb8770d51ea05d18686f7--qa-onrex.netlify.app/reports/20261226_042724_1798256367505.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 2,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-26T03:34:57.741000Z",
+          "end_time": "2026-12-26T04:36:19.130+01:00"
+        }
+      ]
     },
     "intacc": {
       "total": 0,
