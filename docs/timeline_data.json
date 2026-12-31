@@ -5301,10 +5301,34 @@
   },
   "2026-12-30T21:00:00Z": {
     "ALL": {
-      "total": 3,
-      "passed": 3,
+      "total": 12,
+      "passed": 12,
       "failed": 0,
       "passed_details": [
+        {
+          "full_name": "3_vehicle page/3a_1_DDT - special VIN identifications",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684538405.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:35:31.031000Z",
+          "end_time": "2026-12-30T22:44:23.574+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2b_ClaimType_PrintFlagLogic",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684535160.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:10:42.374000Z",
+          "end_time": "2026-12-30T22:23:24.505+01:00"
+        },
         {
           "full_name": "3_vehicle page/3c_vehicle identification LKW",
           "netlify_url": "https://6b36024647db9e1cea8a43cf--qa-onrex.netlify.app/reports/20261230_220545_1798684540820.html",
@@ -5316,6 +5340,54 @@
           "skipped": 0,
           "start_time": "2026-12-30T21:46:27.055000Z",
           "end_time": "2026-12-30T22:48:34.128+01:00"
+        },
+        {
+          "full_name": "Scan vehicle documents",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684536204.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:23:28.765000Z",
+          "end_time": "2026-12-30T22:30:40.513+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3b_vehicle identification PKW Opel Zafira",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684539812.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:44:27.646000Z",
+          "end_time": "2026-12-30T22:46:23.042+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-2_vehicle data - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684542845.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:53:38.186000Z",
+          "end_time": "2026-12-30T22:57:55.623+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2a_Case admin data",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684534025.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:09:06.339000Z",
+          "end_time": "2026-12-30T22:10:37.875+01:00"
         },
         {
           "full_name": "1_Login_logout/1a_Login-Logout",
@@ -5330,6 +5402,18 @@
           "end_time": "2026-12-30T22:07:40.639+01:00"
         },
         {
+          "full_name": "1_Login_logout/1b_login_logout_multi_client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684532910.html",
+          "profile": "multi user intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:07:45.128000Z",
+          "end_time": "2026-12-30T22:09:02.065+01:00"
+        },
+        {
           "full_name": "3_vehicle page/3d_Skoda/3d-1_vehicle identification PKW Skoda",
           "netlify_url": "https://6b36024647db9e1cea8a43cf--qa-onrex.netlify.app/reports/20261230_220545_1798684541850.html",
           "profile": "default intdev",
@@ -5340,15 +5424,63 @@
           "skipped": 0,
           "start_time": "2026-12-30T21:48:38.136000Z",
           "end_time": "2026-12-30T22:53:34.016+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-3_serial equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684543907.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:57:59.635000Z",
+          "end_time": "2026-12-30T23:00:52.623+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3a_vehicle identification VIN",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684537261.html",
+          "profile": "default intdev",
+          "passed": 10,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:30:44.700000Z",
+          "end_time": "2026-12-30T22:35:26.943+01:00"
         }
       ],
       "failed_details": []
     },
     "intdev": {
-      "total": 3,
-      "passed": 3,
+      "total": 12,
+      "passed": 12,
       "failed": 0,
       "passed_details": [
+        {
+          "full_name": "3_vehicle page/3a_1_DDT - special VIN identifications",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684538405.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:35:31.031000Z",
+          "end_time": "2026-12-30T22:44:23.574+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2b_ClaimType_PrintFlagLogic",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684535160.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:10:42.374000Z",
+          "end_time": "2026-12-30T22:23:24.505+01:00"
+        },
         {
           "full_name": "3_vehicle page/3c_vehicle identification LKW",
           "netlify_url": "https://6b36024647db9e1cea8a43cf--qa-onrex.netlify.app/reports/20261230_220545_1798684540820.html",
@@ -5360,6 +5492,54 @@
           "skipped": 0,
           "start_time": "2026-12-30T21:46:27.055000Z",
           "end_time": "2026-12-30T22:48:34.128+01:00"
+        },
+        {
+          "full_name": "Scan vehicle documents",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684536204.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:23:28.765000Z",
+          "end_time": "2026-12-30T22:30:40.513+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3b_vehicle identification PKW Opel Zafira",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684539812.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:44:27.646000Z",
+          "end_time": "2026-12-30T22:46:23.042+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-2_vehicle data - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684542845.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:53:38.186000Z",
+          "end_time": "2026-12-30T22:57:55.623+01:00"
+        },
+        {
+          "full_name": "2_case admin page/2a_Case admin data",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684534025.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:09:06.339000Z",
+          "end_time": "2026-12-30T22:10:37.875+01:00"
         },
         {
           "full_name": "1_Login_logout/1a_Login-Logout",
@@ -5374,6 +5554,18 @@
           "end_time": "2026-12-30T22:07:40.639+01:00"
         },
         {
+          "full_name": "1_Login_logout/1b_login_logout_multi_client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684532910.html",
+          "profile": "multi user intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:07:45.128000Z",
+          "end_time": "2026-12-30T22:09:02.065+01:00"
+        },
+        {
           "full_name": "3_vehicle page/3d_Skoda/3d-1_vehicle identification PKW Skoda",
           "netlify_url": "https://6b36024647db9e1cea8a43cf--qa-onrex.netlify.app/reports/20261230_220545_1798684541850.html",
           "profile": "default intdev",
@@ -5384,6 +5576,2209 @@
           "skipped": 0,
           "start_time": "2026-12-30T21:48:38.136000Z",
           "end_time": "2026-12-30T22:53:34.016+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-3_serial equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684543907.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:57:59.635000Z",
+          "end_time": "2026-12-30T23:00:52.623+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3a_vehicle identification VIN",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684537261.html",
+          "profile": "default intdev",
+          "passed": 10,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T21:30:44.700000Z",
+          "end_time": "2026-12-30T22:35:26.943+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-30T22:00:00Z": {
+    "ALL": {
+      "total": 11,
+      "passed": 9,
+      "failed": 2,
+      "passed_details": [
+        {
+          "full_name": "4_participants page/4a_participants",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684553587.html",
+          "profile": "default intdev",
+          "passed": 27,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:19:34.355000Z",
+          "end_time": "2026-12-30T23:28:30.499+01:00"
+        },
+        {
+          "full_name": "5_calculation page/5b_calculation page with BS information",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684555647.html",
+          "profile": "default intdev",
+          "passed": 14,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:34:32.870000Z",
+          "end_time": "2026-12-30T23:40:32.300+01:00"
+        },
+        {
+          "full_name": "5_calculation page/5a_calculation page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684554614.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:28:34.637000Z",
+          "end_time": "2026-12-30T23:34:28.746+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-4_optional equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684544906.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:00:56.549000Z",
+          "end_time": "2026-12-30T23:02:57.629+01:00"
+        },
+        {
+          "full_name": "6_valuation/6a_valuation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684556723.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:40:36.551000Z",
+          "end_time": "2026-12-30T23:48:49.799+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-5_additional equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684545949.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:03:01.562000Z",
+          "end_time": "2026-12-30T23:06:10.279+01:00"
+        },
+        {
+          "full_name": "6_valuation/6b_valuation Expert",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684557770.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:48:54.019000Z",
+          "end_time": "2026-12-30T23:57:12.564+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3g_vehicle tires tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684552520.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:17:07.200000Z",
+          "end_time": "2026-12-30T23:19:30.151+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3f_damage area tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684551487.html",
+          "profile": "default intdev",
+          "passed": 15,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:12:46.939000Z",
+          "end_time": "2026-12-30T23:17:03.078+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "6_valuation/6c_valuation ExpertPlusPartner",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684558880.html",
+          "profile": "SD3ep intdev",
+          "passed": 3,
+          "failed": 2,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:57:16.974000Z",
+          "end_time": "2026-12-31T00:01:35.591+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3e_vehicle states tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684549116.html",
+          "profile": "default intdev",
+          "passed": 0,
+          "failed": 13,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:06:14.170000Z",
+          "end_time": "2026-12-30T23:12:42.720+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 11,
+      "passed": 9,
+      "failed": 2,
+      "passed_details": [
+        {
+          "full_name": "4_participants page/4a_participants",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684553587.html",
+          "profile": "default intdev",
+          "passed": 27,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:19:34.355000Z",
+          "end_time": "2026-12-30T23:28:30.499+01:00"
+        },
+        {
+          "full_name": "5_calculation page/5b_calculation page with BS information",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684555647.html",
+          "profile": "default intdev",
+          "passed": 14,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:34:32.870000Z",
+          "end_time": "2026-12-30T23:40:32.300+01:00"
+        },
+        {
+          "full_name": "5_calculation page/5a_calculation page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684554614.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:28:34.637000Z",
+          "end_time": "2026-12-30T23:34:28.746+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-4_optional equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684544906.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:00:56.549000Z",
+          "end_time": "2026-12-30T23:02:57.629+01:00"
+        },
+        {
+          "full_name": "6_valuation/6a_valuation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684556723.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:40:36.551000Z",
+          "end_time": "2026-12-30T23:48:49.799+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3d_Skoda/3d-5_additional equipment - Skoda",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684545949.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:03:01.562000Z",
+          "end_time": "2026-12-30T23:06:10.279+01:00"
+        },
+        {
+          "full_name": "6_valuation/6b_valuation Expert",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684557770.html",
+          "profile": "default intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:48:54.019000Z",
+          "end_time": "2026-12-30T23:57:12.564+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3g_vehicle tires tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684552520.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:17:07.200000Z",
+          "end_time": "2026-12-30T23:19:30.151+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3f_damage area tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684551487.html",
+          "profile": "default intdev",
+          "passed": 15,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:12:46.939000Z",
+          "end_time": "2026-12-30T23:17:03.078+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "6_valuation/6c_valuation ExpertPlusPartner",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684558880.html",
+          "profile": "SD3ep intdev",
+          "passed": 3,
+          "failed": 2,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:57:16.974000Z",
+          "end_time": "2026-12-31T00:01:35.591+01:00"
+        },
+        {
+          "full_name": "3_vehicle page/3e_vehicle states tab",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684549116.html",
+          "profile": "default intdev",
+          "passed": 0,
+          "failed": 13,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T22:06:14.170000Z",
+          "end_time": "2026-12-30T23:12:42.720+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-30T23:00:00Z": {
+    "ALL": {
+      "total": 10,
+      "passed": 8,
+      "failed": 2,
+      "passed_details": [
+        {
+          "full_name": "8_media page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684564112.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:15:12.411000Z",
+          "end_time": "2026-12-31T00:36:50.966+01:00"
+        },
+        {
+          "full_name": "6_valuation/6e_Manual Valuation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684561767.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:05:50.737000Z",
+          "end_time": "2026-12-31T00:07:54.556+01:00"
+        },
+        {
+          "full_name": "settings/Test invoice number structure settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684570089.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:58:39.958000Z",
+          "end_time": "2026-12-31T01:16:51.888+01:00"
+        },
+        {
+          "full_name": "master data/1_text block master data",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684566242.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:40:23.813000Z",
+          "end_time": "2026-12-31T00:42:38.773+01:00"
+        },
+        {
+          "full_name": "settings/invoice settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684568048.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:44:18.203000Z",
+          "end_time": "2026-12-31T00:52:32.580+01:00"
+        },
+        {
+          "full_name": "Accounting",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684567109.html",
+          "profile": "default intdev",
+          "passed": 4,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:42:42.714000Z",
+          "end_time": "2026-12-31T00:44:14.204+01:00"
+        },
+        {
+          "full_name": "6_valuation/6d_valuation HGV",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684560342.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:01:39.950000Z",
+          "end_time": "2026-12-31T00:05:46.606+01:00"
+        },
+        {
+          "full_name": "invoice",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684568994.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:52:36.806000Z",
+          "end_time": "2026-12-31T00:58:35.865+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "9_regional salvage request",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684565277.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:36:55.275000Z",
+          "end_time": "2026-12-31T00:40:19.856+01:00"
+        },
+        {
+          "full_name": "7_market value page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684562854.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:07:58.512000Z",
+          "end_time": "2026-12-31T00:15:08.461+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 10,
+      "passed": 8,
+      "failed": 2,
+      "passed_details": [
+        {
+          "full_name": "8_media page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684564112.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:15:12.411000Z",
+          "end_time": "2026-12-31T00:36:50.966+01:00"
+        },
+        {
+          "full_name": "6_valuation/6e_Manual Valuation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684561767.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:05:50.737000Z",
+          "end_time": "2026-12-31T00:07:54.556+01:00"
+        },
+        {
+          "full_name": "settings/Test invoice number structure settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684570089.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:58:39.958000Z",
+          "end_time": "2026-12-31T01:16:51.888+01:00"
+        },
+        {
+          "full_name": "master data/1_text block master data",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684566242.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:40:23.813000Z",
+          "end_time": "2026-12-31T00:42:38.773+01:00"
+        },
+        {
+          "full_name": "settings/invoice settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684568048.html",
+          "profile": "default intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:44:18.203000Z",
+          "end_time": "2026-12-31T00:52:32.580+01:00"
+        },
+        {
+          "full_name": "Accounting",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684567109.html",
+          "profile": "default intdev",
+          "passed": 4,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:42:42.714000Z",
+          "end_time": "2026-12-31T00:44:14.204+01:00"
+        },
+        {
+          "full_name": "6_valuation/6d_valuation HGV",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220545_1798684560342.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:01:39.950000Z",
+          "end_time": "2026-12-31T00:05:46.606+01:00"
+        },
+        {
+          "full_name": "invoice",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684568994.html",
+          "profile": "default intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:52:36.806000Z",
+          "end_time": "2026-12-31T00:58:35.865+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "9_regional salvage request",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684565277.html",
+          "profile": "default intdev",
+          "passed": 12,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:36:55.275000Z",
+          "end_time": "2026-12-31T00:40:19.856+01:00"
+        },
+        {
+          "full_name": "7_market value page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684562854.html",
+          "profile": "default intdev",
+          "passed": 6,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-30T23:07:58.512000Z",
+          "end_time": "2026-12-31T00:15:08.461+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-31T00:00:00Z": {
+    "ALL": {
+      "total": 3,
+      "passed": 2,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "settings/workflow/invoice wf - allowed actions",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684572427.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:50:53.332000Z",
+          "end_time": "2026-12-31T01:56:12.521+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/DYNAREX on Demand",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684573620.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:56:16.535000Z",
+          "end_time": "2026-12-31T02:03:00.700+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "settings/workflow/workflow settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684571393.html",
+          "profile": "default intdev",
+          "passed": 56,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:16:56.160000Z",
+          "end_time": "2026-12-31T01:50:49.070+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 3,
+      "passed": 2,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "settings/workflow/invoice wf - allowed actions",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684572427.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:50:53.332000Z",
+          "end_time": "2026-12-31T01:56:12.521+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/DYNAREX on Demand",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684573620.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:56:16.535000Z",
+          "end_time": "2026-12-31T02:03:00.700+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "settings/workflow/workflow settings",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684571393.html",
+          "profile": "default intdev",
+          "passed": 56,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T00:16:56.160000Z",
+          "end_time": "2026-12-31T01:50:49.070+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-31T01:00:00Z": {
+    "ALL": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "billing/State assessment/Billing state assessment for new DYNAREX client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684578596.html",
+          "profile": "default member intdev",
+          "passed": 22,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:33:51.490000Z",
+          "end_time": "2026-12-31T02:41:31.109+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/billing state assessment - SD3EP",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684579497.html",
+          "profile": "default member intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:41:35.347000Z",
+          "end_time": "2026-12-31T02:47:09.899+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/member - get initial billing counts",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684574646.html",
+          "profile": "default member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:03:04.943000Z",
+          "end_time": "2026-12-31T02:04:01.393+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/Billing state assessment for new Sd3EP client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684580367.html",
+          "profile": "default member intdev",
+          "passed": 18,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:47:13.940000Z",
+          "end_time": "2026-12-31T02:53:48.563+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/DYNAREX on Demand - without old case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684575622.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:04:05.438000Z",
+          "end_time": "2026-12-31T02:12:05.834+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/DoD - state assessment not available",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684581267.html",
+          "profile": "default member intdev",
+          "passed": 23,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:53:52.598000Z",
+          "end_time": "2026-12-31T03:04:10.899+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/member - get final DoD check",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684576518.html",
+          "profile": "default member intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:12:10.113000Z",
+          "end_time": "2026-12-31T02:13:26.787+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "billing/State assessment/billing state assessment - DYNAREX",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684577580.html",
+          "profile": "default member intdev",
+          "passed": 38,
+          "failed": 2,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:13:30.888000Z",
+          "end_time": "2026-12-31T02:33:47.251+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "billing/State assessment/Billing state assessment for new DYNAREX client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684578596.html",
+          "profile": "default member intdev",
+          "passed": 22,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:33:51.490000Z",
+          "end_time": "2026-12-31T02:41:31.109+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/billing state assessment - SD3EP",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684579497.html",
+          "profile": "default member intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:41:35.347000Z",
+          "end_time": "2026-12-31T02:47:09.899+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/member - get initial billing counts",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684574646.html",
+          "profile": "default member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:03:04.943000Z",
+          "end_time": "2026-12-31T02:04:01.393+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/Billing state assessment for new Sd3EP client",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684580367.html",
+          "profile": "default member intdev",
+          "passed": 18,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:47:13.940000Z",
+          "end_time": "2026-12-31T02:53:48.563+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/DYNAREX on Demand - without old case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684575622.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:04:05.438000Z",
+          "end_time": "2026-12-31T02:12:05.834+01:00"
+        },
+        {
+          "full_name": "billing/State assessment/DoD - state assessment not available",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684581267.html",
+          "profile": "default member intdev",
+          "passed": 23,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:53:52.598000Z",
+          "end_time": "2026-12-31T03:04:10.899+01:00"
+        },
+        {
+          "full_name": "billing/DoD Regression/member - get final DoD check",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684576518.html",
+          "profile": "default member intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:12:10.113000Z",
+          "end_time": "2026-12-31T02:13:26.787+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "billing/State assessment/billing state assessment - DYNAREX",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684577580.html",
+          "profile": "default member intdev",
+          "passed": 38,
+          "failed": 2,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T01:13:30.888000Z",
+          "end_time": "2026-12-31T02:33:47.251+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-31T02:00:00Z": {
+    "ALL": {
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "CorrespondenceTemplate_Editable",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684588365.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:34:02.607000Z",
+          "end_time": "2026-12-31T03:35:30.067+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_ParticipantPage",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685480954.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:47:26.942000Z",
+          "end_time": "2026-12-31T03:51:16.444+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - GTU DoD",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684585468.html",
+          "profile": "default GTU DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:14:51.500000Z",
+          "end_time": "2026-12-31T03:17:30.692+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Member Login",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033943_1798685477321.html",
+          "profile": "default member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:39:50.814000Z",
+          "end_time": "2026-12-31T03:40:44.703+01:00"
+        },
+        {
+          "full_name": "DEKRA HU",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033701_1798684752500.html",
+          "profile": "DAT HU intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:37:07.049000Z",
+          "end_time": "2026-12-31T03:39:11.535+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - DoD",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684583751.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:09:13.326000Z",
+          "end_time": "2026-12-31T03:11:59.736+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Adminpage",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685478857.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:40:49.020000Z",
+          "end_time": "2026-12-31T03:46:03.829+01:00"
+        },
+        {
+          "full_name": "Multiple calculation providers",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684586342.html",
+          "profile": "default intdev",
+          "passed": 35,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:17:34.978000Z",
+          "end_time": "2026-12-31T03:25:04.155+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Custom_Page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685479984.html",
+          "profile": "default intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:46:08.276000Z",
+          "end_time": "2026-12-31T03:47:22.610+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Auto Requested - DYNAREX",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684582102.html",
+          "profile": "default intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:04:15.314000Z",
+          "end_time": "2026-12-31T03:06:13.016+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Auto Requested - SD3ep",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684582918.html",
+          "profile": "SD3ep intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:06:17.391000Z",
+          "end_time": "2026-12-31T03:09:08.819+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - DoD plus",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684584597.html",
+          "profile": "default DoDplus intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:12:03.951000Z",
+          "end_time": "2026-12-31T03:14:47.203+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings - department page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688826559.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:58:58.412000Z",
+          "end_time": "2026-12-31T03:59:57.043+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings - department page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688822505.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:56:14.112000Z",
+          "end_time": "2026-12-31T03:57:13.845+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/member - deactivate DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688823746.html",
+          "profile": "member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:57:17.863000Z",
+          "end_time": "2026-12-31T03:57:47.123+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/member - activate DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688825692.html",
+          "profile": "member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:58:28.328000Z",
+          "end_time": "2026-12-31T03:58:54.448+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Offices",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688821526.html",
+          "profile": "dynarex intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:53:13.719000Z",
+          "end_time": "2026-12-31T03:56:10.288+01:00"
+        },
+        {
+          "full_name": "Test Suites/login-logout",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688820208.html",
+          "profile": "dynarex intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:52:14.008000Z",
+          "end_time": "2026-12-31T03:53:09.713+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings departmemnt page not available without DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688824702.html",
+          "profile": "dynarex intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:57:51.186000Z",
+          "end_time": "2026-12-31T03:58:24.345+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "Audatex - Regression test",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684587412.html",
+          "profile": "default intdev",
+          "passed": 26,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:25:08.416000Z",
+          "end_time": "2026-12-31T03:33:58.311+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "passed_details": [
+        {
+          "full_name": "CorrespondenceTemplate_Editable",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684588365.html",
+          "profile": "default intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:34:02.607000Z",
+          "end_time": "2026-12-31T03:35:30.067+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_ParticipantPage",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685480954.html",
+          "profile": "default intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:47:26.942000Z",
+          "end_time": "2026-12-31T03:51:16.444+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - GTU DoD",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684585468.html",
+          "profile": "default GTU DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:14:51.500000Z",
+          "end_time": "2026-12-31T03:17:30.692+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Member Login",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033943_1798685477321.html",
+          "profile": "default member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:39:50.814000Z",
+          "end_time": "2026-12-31T03:40:44.703+01:00"
+        },
+        {
+          "full_name": "DEKRA HU",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033701_1798684752500.html",
+          "profile": "DAT HU intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:37:07.049000Z",
+          "end_time": "2026-12-31T03:39:11.535+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - DoD",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684583751.html",
+          "profile": "default DoD intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:09:13.326000Z",
+          "end_time": "2026-12-31T03:11:59.736+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Adminpage",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685478857.html",
+          "profile": "default intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:40:49.020000Z",
+          "end_time": "2026-12-31T03:46:03.829+01:00"
+        },
+        {
+          "full_name": "Multiple calculation providers",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684586342.html",
+          "profile": "default intdev",
+          "passed": 35,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:17:34.978000Z",
+          "end_time": "2026-12-31T03:25:04.155+01:00"
+        },
+        {
+          "full_name": "Z_Online/Z_Online_Custom_Page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_033944_1798685479984.html",
+          "profile": "default intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:46:08.276000Z",
+          "end_time": "2026-12-31T03:47:22.610+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Auto Requested - DYNAREX",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684582102.html",
+          "profile": "default intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:04:15.314000Z",
+          "end_time": "2026-12-31T03:06:13.016+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Auto Requested - SD3ep",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684582918.html",
+          "profile": "SD3ep intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:06:17.391000Z",
+          "end_time": "2026-12-31T03:09:08.819+01:00"
+        },
+        {
+          "full_name": "Automatic Downtime request check/Downtime Not Auto Requested - DoD plus",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684584597.html",
+          "profile": "default DoDplus intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:12:03.951000Z",
+          "end_time": "2026-12-31T03:14:47.203+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings - department page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688826559.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:58:58.412000Z",
+          "end_time": "2026-12-31T03:59:57.043+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings - department page",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688822505.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:56:14.112000Z",
+          "end_time": "2026-12-31T03:57:13.845+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/member - deactivate DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688823746.html",
+          "profile": "member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:57:17.863000Z",
+          "end_time": "2026-12-31T03:57:47.123+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/member - activate DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688825692.html",
+          "profile": "member intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:58:28.328000Z",
+          "end_time": "2026-12-31T03:58:54.448+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Offices",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688821526.html",
+          "profile": "dynarex intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:53:13.719000Z",
+          "end_time": "2026-12-31T03:56:10.288+01:00"
+        },
+        {
+          "full_name": "Test Suites/login-logout",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688820208.html",
+          "profile": "dynarex intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:52:14.008000Z",
+          "end_time": "2026-12-31T03:53:09.713+01:00"
+        },
+        {
+          "full_name": "Test Suites/departments/settings departmemnt page not available without DYNAREXorg module",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688824702.html",
+          "profile": "dynarex intdev",
+          "passed": 1,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:57:51.186000Z",
+          "end_time": "2026-12-31T03:58:24.345+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "Audatex - Regression test",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261230_220546_1798684587412.html",
+          "profile": "default intdev",
+          "passed": 26,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T02:25:08.416000Z",
+          "end_time": "2026-12-31T03:33:58.311+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-31T03:00:00Z": {
+    "ALL": {
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Search",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688829440.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:05:16.759000Z",
+          "end_time": "2026-12-31T04:06:37.767+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Filters",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688835761.html",
+          "profile": "dynarex intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:30:16.654000Z",
+          "end_time": "2026-12-31T04:31:15.256+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - User profile",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688833955.html",
+          "profile": "dynarex intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:23:37.079000Z",
+          "end_time": "2026-12-31T04:26:51.001+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Standart roles",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688827574.html",
+          "profile": "dynarex intdev",
+          "passed": 15,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:00:00.847000Z",
+          "end_time": "2026-12-31T04:01:19.991+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Custom roles",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688828567.html",
+          "profile": "dynarex intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:01:24.141000Z",
+          "end_time": "2026-12-31T04:05:12.904+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Cleanup",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688836753.html",
+          "profile": "dynarex intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:31:19.472000Z",
+          "end_time": "2026-12-31T04:32:28.187+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Cleanup",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688831975.html",
+          "profile": "dynarex intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:15:00.222000Z",
+          "end_time": "2026-12-31T04:16:09.073+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Change Login Email",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688834884.html",
+          "profile": "dynarex intdev",
+          "passed": 10,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:26:54.889000Z",
+          "end_time": "2026-12-31T04:30:12.297+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - General",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688832958.html",
+          "profile": "dynarex intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:16:13.014000Z",
+          "end_time": "2026-12-31T04:23:33.035+01:00"
+        },
+        {
+          "full_name": "Test Suites/Case Validation/Case Validation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688839052.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:45:57.962000Z",
+          "end_time": "2026-12-31T04:46:29.368+01:00"
+        },
+        {
+          "full_name": "Test Suites/Case Validation/Invoice Validation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688840196.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:46:33.325000Z",
+          "end_time": "2026-12-31T04:46:59.229+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order forwarded to another user",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689558282.html",
+          "profile": "default - intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:50:58.243000Z",
+          "end_time": "2026-12-31T04:52:00.596+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order accepted and revoked",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689557387.html",
+          "profile": "default - intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:49:53.366000Z",
+          "end_time": "2026-12-31T04:50:54.548+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order not accepted and revoked",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689556248.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:49:18.058000Z",
+          "end_time": "2026-12-31T04:49:49.605+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Inbox Import",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689560360.html",
+          "profile": "default - intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:53:04.640000Z",
+          "end_time": "2026-12-31T04:54:02.262+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID UI case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689561301.html",
+          "profile": "default - intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:54:06.086000Z",
+          "end_time": "2026-12-31T04:55:13.088+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order with line break",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689564580.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:56:33.927000Z",
+          "end_time": "2026-12-31T04:57:10.614+01:00"
+        },
+        {
+          "full_name": "Test Suites/Reject order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689555253.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:48:45.604000Z",
+          "end_time": "2026-12-31T04:49:14.297+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify participant details from inbox order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689566430.html",
+          "profile": "default - intdev (deutsch)",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:58:00.020000Z",
+          "end_time": "2026-12-31T04:59:13.200+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order without line break",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689565457.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:57:14.273000Z",
+          "end_time": "2026-12-31T04:57:56.290+01:00"
+        },
+        {
+          "full_name": "Test Suites/Return order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689559460.html",
+          "profile": "default - intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:52:04.342000Z",
+          "end_time": "2026-12-31T04:53:00.912+01:00"
+        },
+        {
+          "full_name": "Test Suites/Accept order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689554005.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:48:00.821000Z",
+          "end_time": "2026-12-31T04:48:41.831+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "Test Suites/Settings/Templates",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688837966.html",
+          "profile": "dynarex intdev",
+          "passed": 11,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:32:32.407000Z",
+          "end_time": "2026-12-31T04:45:53.886+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Verify roles permissions",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688830933.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:06:41.700000Z",
+          "end_time": "2026-12-31T04:14:55.671+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Workflow",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689563240.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 2,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:55:16.846000Z",
+          "end_time": "2026-12-31T04:56:30.221+01:00"
+        }
+      ]
+    },
+    "intdev": {
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Search",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688829440.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:05:16.759000Z",
+          "end_time": "2026-12-31T04:06:37.767+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Filters",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688835761.html",
+          "profile": "dynarex intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:30:16.654000Z",
+          "end_time": "2026-12-31T04:31:15.256+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - User profile",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688833955.html",
+          "profile": "dynarex intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:23:37.079000Z",
+          "end_time": "2026-12-31T04:26:51.001+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Standart roles",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688827574.html",
+          "profile": "dynarex intdev",
+          "passed": 15,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:00:00.847000Z",
+          "end_time": "2026-12-31T04:01:19.991+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Custom roles",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688828567.html",
+          "profile": "dynarex intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:01:24.141000Z",
+          "end_time": "2026-12-31T04:05:12.904+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Cleanup",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688836753.html",
+          "profile": "dynarex intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:31:19.472000Z",
+          "end_time": "2026-12-31T04:32:28.187+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Cleanup",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688831975.html",
+          "profile": "dynarex intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:15:00.222000Z",
+          "end_time": "2026-12-31T04:16:09.073+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - Change Login Email",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688834884.html",
+          "profile": "dynarex intdev",
+          "passed": 10,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:26:54.889000Z",
+          "end_time": "2026-12-31T04:30:12.297+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Users/Users - General",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688832958.html",
+          "profile": "dynarex intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:16:13.014000Z",
+          "end_time": "2026-12-31T04:23:33.035+01:00"
+        },
+        {
+          "full_name": "Test Suites/Case Validation/Case Validation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688839052.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:45:57.962000Z",
+          "end_time": "2026-12-31T04:46:29.368+01:00"
+        },
+        {
+          "full_name": "Test Suites/Case Validation/Invoice Validation",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688840196.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:46:33.325000Z",
+          "end_time": "2026-12-31T04:46:59.229+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order forwarded to another user",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689558282.html",
+          "profile": "default - intdev",
+          "passed": 12,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:50:58.243000Z",
+          "end_time": "2026-12-31T04:52:00.596+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order accepted and revoked",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689557387.html",
+          "profile": "default - intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:49:53.366000Z",
+          "end_time": "2026-12-31T04:50:54.548+01:00"
+        },
+        {
+          "full_name": "Test Suites/Order not accepted and revoked",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689556248.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:49:18.058000Z",
+          "end_time": "2026-12-31T04:49:49.605+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Inbox Import",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689560360.html",
+          "profile": "default - intdev",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:53:04.640000Z",
+          "end_time": "2026-12-31T04:54:02.262+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID UI case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689561301.html",
+          "profile": "default - intdev",
+          "passed": 8,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:54:06.086000Z",
+          "end_time": "2026-12-31T04:55:13.088+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order with line break",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689564580.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:56:33.927000Z",
+          "end_time": "2026-12-31T04:57:10.614+01:00"
+        },
+        {
+          "full_name": "Test Suites/Reject order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689555253.html",
+          "profile": "default - intdev",
+          "passed": 5,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:48:45.604000Z",
+          "end_time": "2026-12-31T04:49:14.297+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify participant details from inbox order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689566430.html",
+          "profile": "default - intdev (deutsch)",
+          "passed": 9,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:58:00.020000Z",
+          "end_time": "2026-12-31T04:59:13.200+01:00"
+        },
+        {
+          "full_name": "Test Suites/Inbox order without line break",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689565457.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:57:14.273000Z",
+          "end_time": "2026-12-31T04:57:56.290+01:00"
+        },
+        {
+          "full_name": "Test Suites/Return order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689559460.html",
+          "profile": "default - intdev",
+          "passed": 7,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:52:04.342000Z",
+          "end_time": "2026-12-31T04:53:00.912+01:00"
+        },
+        {
+          "full_name": "Test Suites/Accept order",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689554005.html",
+          "profile": "default - intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:48:00.821000Z",
+          "end_time": "2026-12-31T04:48:41.831+01:00"
+        }
+      ],
+      "failed_details": [
+        {
+          "full_name": "Test Suites/Settings/Templates",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035202_1798688837966.html",
+          "profile": "dynarex intdev",
+          "passed": 11,
+          "failed": 1,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:32:32.407000Z",
+          "end_time": "2026-12-31T04:45:53.886+01:00"
+        },
+        {
+          "full_name": "Test Suites/Settings/Permissions/Permissions - Verify roles permissions",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_035201_1798688830933.html",
+          "profile": "dynarex intdev",
+          "passed": 3,
+          "failed": 3,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:06:41.700000Z",
+          "end_time": "2026-12-31T04:14:55.671+01:00"
+        },
+        {
+          "full_name": "Test Suites/Verify Recipient ID Workflow",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_044752_1798689563240.html",
+          "profile": "default - intdev",
+          "passed": 1,
+          "failed": 5,
+          "error": 2,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T03:55:16.846000Z",
+          "end_time": "2026-12-31T04:56:30.221+01:00"
+        }
+      ]
+    },
+    "intacc": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "passed_details": [],
+      "failed_details": []
+    }
+  },
+  "2026-12-31T04:00:00Z": {
+    "ALL": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050000_1798690062634.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:03:45.343000Z",
+          "end_time": "2026-12-31T05:05:40.163+01:00"
+        },
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_045959_1798690061273.html",
+          "profile": "default - intdev",
+          "passed": 17,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:00:07.479000Z",
+          "end_time": "2026-12-31T05:03:41.494+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690752721.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:08:55.472000Z",
+          "end_time": "2026-12-31T05:11:22.317+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690755325.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:17:34.362000Z",
+          "end_time": "2026-12-31T05:19:10.334+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690753912.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:11:26.138000Z",
+          "end_time": "2026-12-31T05:17:30.415+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690751247.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:08:28.993000Z",
+          "end_time": "2026-12-31T05:08:51.646+01:00"
+        }
+      ],
+      "failed_details": []
+    },
+    "intdev": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "passed_details": [
+        {
+          "full_name": "Test Suites/GU Interface with distribution export",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050000_1798690062634.html",
+          "profile": "default - intdev",
+          "passed": 13,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:03:45.343000Z",
+          "end_time": "2026-12-31T05:05:40.163+01:00"
+        },
+        {
+          "full_name": "Test Suites/GU Interface without distribution export",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_045959_1798690061273.html",
+          "profile": "default - intdev",
+          "passed": 17,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:00:07.479000Z",
+          "end_time": "2026-12-31T05:03:41.494+01:00"
+        },
+        {
+          "full_name": "office management",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690752721.html",
+          "profile": "default_intdev",
+          "passed": 6,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:08:55.472000Z",
+          "end_time": "2026-12-31T05:11:22.317+01:00"
+        },
+        {
+          "full_name": "Email credentials",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690755325.html",
+          "profile": "default_intdev",
+          "passed": 3,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:17:34.362000Z",
+          "end_time": "2026-12-31T05:19:10.334+01:00"
+        },
+        {
+          "full_name": "case",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690753912.html",
+          "profile": "default_intdev",
+          "passed": 11,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:11:26.138000Z",
+          "end_time": "2026-12-31T05:17:30.415+01:00"
+        },
+        {
+          "full_name": "login-logout",
+          "netlify_url": "https://6b360f799450d588a537ecc1--qa-onrex.netlify.app/reports/20261231_050822_1798690751247.html",
+          "profile": "default_intdev",
+          "passed": 2,
+          "failed": 0,
+          "error": 0,
+          "incomplete": 0,
+          "skipped": 0,
+          "start_time": "2026-12-31T04:08:28.993000Z",
+          "end_time": "2026-12-31T05:08:51.646+01:00"
         }
       ],
       "failed_details": []
